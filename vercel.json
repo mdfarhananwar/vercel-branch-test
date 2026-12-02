@@ -1,7 +1,8 @@
 {
   "git": {
     "deploymentEnabled": {
-      "main": true
+      "main": true,
+      "qual/test-linux-a": false
     }
   }
 }
